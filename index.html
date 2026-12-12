@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jagath's professional portfolio — commerce, finance, business analytics, research and leadership.">
+  <meta name="theme-color" content="#101c2c">
+  <title>Jagath | Professional Portfolio</title>
+  <style>
+    :root{--navy:#101c2c;--navy2:#192b40;--ink:#182333;--muted:#687587;--paper:#f6f5f1;--white:#fff;--line:#e3e6e9;--blue:#a9c7e8;--accent:#c6d9ed;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(246,245,241,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(20,35,52,.08)}
+    .nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.15rem;font-weight:800;letter-spacing:.09em}.brand span{color:#718ba8}
+    .links{display:flex;gap:27px;align-items:center;font-size:.83rem;color:#536174}.links a:hover{color:#101c2c}.menu{display:none;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 12px}
+    .hero{background:var(--navy);color:white;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(198,217,237,.14);border-radius:50%;right:-150px;top:-210px;box-shadow:0 0 0 55px rgba(198,217,237,.025),0 0 0 110px rgba(198,217,237,.02)}
+    .hero-grid{min-height:610px;display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center;padding-top:70px;padding-bottom:78px;position:relative;z-index:1}
+    .eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:#a9c7e8;font-weight:700}.hero h1{font-size:clamp(3.5rem,8vw,6.7rem);line-height:.98;letter-spacing:-.065em;margin:22px 0 18px;font-weight:750}.hero h1 em{font-style:normal;color:var(--blue)}
+    .hero h2{font-size:1.12rem;font-weight:500;color:#d5e0eb;margin:0 0 18px}.hero p{max-width:600px;color:#b8c5d2;font-size:1rem;line-height:1.85}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:5px;font-size:.86rem;font-weight:700;border:1px solid #d8e4f0}.btn.primary{background:#dce9f5;color:#142438}.btn.secondary{color:white;border-color:#53677d}.btn:hover{transform:translateY(-2px)}
+    .portrait{width:min(100%,330px);aspect-ratio:4/5;border:1px solid rgba(220,233,245,.35);background:linear-gradient(145deg,#243b54,#142337);display:flex;align-items:center;justify-content:center;margin-left:auto;position:relative}
+    .portrait-inner{text-align:center;padding:25px;color:#d4e0eb}.portrait .monogram{font-size:5rem;line-height:1;font-weight:800;letter-spacing:-.08em;color:#dce9f5}.portrait small{display:block;margin-top:16px;letter-spacing:.15em;text-transform:uppercase;font-size:.65rem;color:#a9bfd4}
+    section{padding:100px 0}.section-kicker{color:#7489a0;text-transform:uppercase;letter-spacing:.18em;font-size:.7rem;font-weight:800}.section-title{font-size:clamp(2.1rem,4vw,3.25rem);letter-spacing:-.045em;line-height:1.1;margin:12px 0 18px}.lead{max-width:720px;color:var(--muted);font-size:1.02rem}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:start}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:white;border:1px solid var(--line);padding:22px}.fact strong{display:block;font-size:1.5rem;color:var(--navy)}.fact span{font-size:.8rem;color:var(--muted)}
+    .soft{background:#eeefed}.timeline{margin-top:35px;border-left:1px solid #b9c6d3;padding-left:28px;display:grid;gap:22px}.item{position:relative;background:white;border:1px solid var(--line);padding:24px 26px}.item:before{content:"";position:absolute;left:-35px;top:29px;width:12px;height:12px;border-radius:50%;background:#718ba8;border:3px solid var(--paper)}.item h3{margin:0 0 5px;font-size:1.08rem}.meta{font-size:.78rem;color:#718096;margin-bottom:10px}.item p{margin:0;color:var(--muted);font-size:.92rem}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:35px}.card{background:white;border:1px solid var(--line);padding:27px;min-height:210px;display:flex;flex-direction:column}.card .number{font-size:.72rem;letter-spacing:.14em;color:#8195aa;font-weight:800}.card h3{font-size:1.22rem;margin:14px 0 8px}.card p{font-size:.9rem;color:var(--muted);margin:0 0 18px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-size:.7rem;background:#edf2f6;color:#43566b;padding:5px 9px;border-radius:3px}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.skill{padding:18px;background:white;border:1px solid var(--line);font-size:.88rem;font-weight:650}
+    .cert-note{padding:24px;border:1px dashed #aab7c5;background:rgba(255,255,255,.55);color:var(--muted);margin-top:28px}
+    .contact{background:var(--navy);color:white}.contact .section-kicker{color:#a9c7e8}.contact .lead{color:#c0ccd8}.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}.contact-links{display:grid;gap:12px}.contact-links a{border-bottom:1px solid #405268;padding:13px 0;color:#e0e9f1}.contact-links a span{color:#a9c7e8;font-size:.78rem;display:block}
+    footer{padding:25px 0;color:#8a95a2;font-size:.76rem;text-align:center;background:#0b1522}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.nav-inner{height:66px}.links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--paper);padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.hero-grid{padding-top:65px;padding-bottom:65px;min-height:auto}.portrait{margin:0;width:210px}.hero h1{font-size:4rem}section{padding:72px 0}.cards{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.facts{max-width:520px}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">JAGATH<span>.</span></a>
+      <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+      <nav class="links">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Personal portfolio · Bengaluru, India</div>
+          <h1>Hello,<br>I'm <em>Jagath.</em></h1>
+          <h2>Commerce · Finance · Business Analytics</h2>
+          <p>I am a commerce student interested in the way business, finance, data and research come together to solve real-world problems. This portfolio brings together my academic journey, projects, experiences and ongoing learning.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Explore my work ↗</a>
+            <a class="btn secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="portrait" aria-label="Profile photo placeholder">
+          <div class="portrait-inner"><div class="monogram">J.</div><small>Profile photograph<br>to be added</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div><div class="section-kicker">01 / About</div><h2 class="section-title">Curious by nature.<br>Driven to keep learning.</h2>
+          <p class="lead">I am pursuing a Bachelor of Commerce at St. Claret College, Bengaluru. My interests include finance, business analysis, data visualisation and research. I enjoy exploring new ideas, building practical skills and taking part in collaborative initiatives.</p>
+          <p class="lead">Through academic projects, presentations and student leadership, I am working to develop a well-rounded understanding of business and the professional world.</p>
+        </div>
+        <div class="facts">
+          <div class="fact"><strong>B.Com</strong><span>Undergraduate studies</span></div>
+          <div class="fact"><strong>Research</strong><span>Academic paper presentation</span></div>
+          <div class="fact"><strong>Power BI</strong><span>Data visualisation projects</span></div>
+          <div class="fact"><strong>Leadership</strong><span>Student-led initiatives</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="education">
+      <div class="wrap"><div class="section-kicker">02 / Education</div><h2 class="section-title">Academic journey</h2>
+        <div class="timeline">
+          <article class="item"><h3>Bachelor of Commerce (B.Com)</h3><div class="meta">St. Claret College · Bengaluru, Karnataka</div><p>Undergraduate commerce studies, developing a foundation in business, accounting, finance and related disciplines. Add your exact study dates and specialisation here.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap"><div class="section-kicker">03 / Selected work</div><h2 class="section-title">Projects & research</h2><p class="lead">A selection of academic and practical work. Add project screenshots, reports and live links as you prepare them.</p>
+        <div class="cards">
+          <article class="card"><div class="number">PROJECT 01 · RESEARCH</div><h3>From Gurukul to Generative AI</h3><p>Research paper exploring Indian education through ethics, technology and sustainability, with a vision towards Viksit Bharat 2047. Presented at an academic conference.</p><div class="tags"><span class="tag">Research</span><span class="tag">Generative AI</span><span class="tag">Indian Education</span></div></article>
+          <article class="card"><div class="number">PROJECT 02 · DATA ANALYTICS</div><h3>Power BI Project</h3><p>Add the project title, business question, dataset, dashboard screenshots and key insights from your Power BI work here.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Data Visualisation</span><span class="tag">Business Analysis</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="experience">
+      <div class="wrap"><div class="section-kicker">04 / Experience & leadership</div><h2 class="section-title">Working with people.<br>Learning by doing.</h2>
+        <div class="timeline">
+          <article class="item"><h3>Coordinator · Leadership Incubation Cell</h3><div class="meta">St. Claret College</div><p>Contributed to student leadership initiatives, event coordination and collaborative activities, including seminars and discussions around technology and inclusive sustainable commerce.</p></article>
+          <article class="item"><h3>Internship & professional experience</h3><div class="meta">Details to be added</div><p>Add verified internship roles, organisation names, dates and responsibilities here as they are confirmed.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="wrap"><div class="section-kicker">05 / Credentials</div><h2 class="section-title">Certifications & learning</h2><p class="lead">A growing record of courses, credentials and professional development.</p>
+        <div class="cert-note">Add each certificate with its exact title, issuing organisation, completion date and credential URL. You can also add certificate images or PDFs once the details are ready.</div>
+      </div>
+    </section>
+
+    <section class="soft" id="skills">
+      <div class="wrap"><div class="section-kicker">06 / Capabilities</div><h2 class="section-title">Skills & interests</h2><p class="lead">Areas I am developing through coursework, projects and practical experience.</p>
+        <div class="skills"><div class="skill">Commerce & Accounting</div><div class="skill">Finance</div><div class="skill">Power BI</div><div class="skill">Microsoft Excel</div><div class="skill">Business Analysis</div><div class="skill">Research</div><div class="skill">Communication</div><div class="skill">Leadership</div></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div><div class="section-kicker">07 / Contact</div><h2 class="section-title">Let's connect.</h2><p class="lead">I'm open to connecting with professionals, learning about opportunities and collaborating on meaningful projects.</p></div>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span>LINKEDIN</span>Add your LinkedIn profile URL ↗</a>
+          <a href="https://github.com/Jagath2502" target="_blank" rel="noreferrer"><span>GITHUB</span>github.com/Jagath2502 ↗</a>
+          <a href="mailto:your.email@example.com"><span>EMAIL</span>Replace with your professional email ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Jagath. Built with care. · <a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
